@@ -1,0 +1,54 @@
+# Privacy Policy for Unofficial Huawei EnVizion 360
+
+**Last Updated: June 2, 2026**
+
+This Privacy Policy describes how the **Unofficial Huawei EnVizion 360** application (the "App"), an independent, unofficial software application created to work with certain 360-degree camera hardware (such as the CV60), handles your information.
+
+Our core philosophy is simple: **Your privacy is paramount, and your data belongs entirely to you.**
+
+---
+
+## 1. Summary of Data Practices
+*   **No Personal Data Collection:** The App does not collect, store, upload, or transmit any personal information, usage analytics, device identifiers, or location data.
+*   **Fully Offline Operation:** The App does not connect to any external servers. All operations are processed locally and offline on your device.
+*   **No Third-Party SDKs:** The App does not contain any third-party ads, analytics platforms, trackers, or marketing frameworks.
+
+---
+
+## 2. Permissions Required & How They Are Used
+To interact with the connected 360-degree camera hardware and save media, the App requires specific system permissions. We only request permissions that are strictly necessary for the App to function:
+
+### A. USB Device Connection (`android.hardware.usb.host`)
+*   **Purpose:** Required to communicate with the plugged-in 360-degree camera hardware via your device's USB Type-C port using SCSI protocols.
+*   **Privacy Impact:** This permission only facilitates hardware communication between the phone and the camera. No data is sent outside the physical connection.
+
+### B. Audio Recording (`android.permission.RECORD_AUDIO`)
+*   **Purpose:** Required to capture audio using your phone's microphone when recording a video.
+*   **Privacy Impact:** Audio stream bytes are processed locally and combined directly with the video stream in the local MP4 container. The App does not record, store, or transmit audio outside of your recorded video files.
+
+### C. Storage Access (MediaStore / Photo & Video Permissions)
+*   **Purpose:** Required to save captured panoramic photographs (JPEG) and recorded video clips (MP4) to your device's public media gallery (typically the `DCIM/Camera` folder) and scan them into the system library.
+*   **Privacy Impact:** The App only writes media files that you explicitly capture. It does not read, access, or scan any other files on your device.
+
+---
+
+## 3. Media Storage and Security
+All photographs and video recordings taken through the App are stored **directly on your device's local storage**. 
+*   We do not have access to your photos or videos.
+*   Your media is never uploaded to any cloud storage or servers by this App. 
+*   It is your responsibility to secure your device and manage your local backups (such as Google Photos or other cloud backup services you have configured on your phone).
+
+---
+
+## 4. Children's Privacy
+Because the App does not collect, request, or share any personal information of any kind from any user, the App is fully compliant with children's privacy regulations, including the Children's Online Privacy Protection Act (COPPA) and General Data Protection Regulation (GDPR) standards.
+
+---
+
+## 5. Changes to This Privacy Policy
+We may update our Privacy Policy from time to time. Since the App operates offline and has no mechanism to notify you automatically, we encourage you to review the legal info section in the App or check the repository documentation.
+
+---
+
+## 6. Contact Us
+If you have any questions or feedback regarding this Privacy Policy or the security of the App, you can contact the project maintainers through the official source repository.
